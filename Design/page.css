@@ -1,0 +1,148 @@
+#logo {
+    margin-top: 30px;
+    width: 50px;
+
+}
+.bienvenue {
+    color:red;
+}
+body{
+    font-family: 'roboto', sans-serif;
+    background: #f4f7f6;
+    margin: 0;
+    
+    
+}
+header{
+    text-align: center ;
+    background: #1d1d1d;
+    color: white;
+    padding-bottom: 30px;
+}
+section{
+    text-align: center;
+}
+h1 {
+    font-family:'theblacklist',arial,sans-serif;
+    margin-top: 0;
+    padding-top: 30px;
+    margin: auto;
+   
+    
+}
+h1:active{
+    color: black;
+}
+@font-face{
+    font-family:'theblacklist' ;
+    src: url('../src/theblacklist.ttf') format('truetype');
+}
+p{
+    text-align: justify;
+}
+h2{
+  font-family: "Open Sans", sans-serif;
+  font-size:1.5em ;
+  width: 400px;
+  padding-top: 30px;
+  margin: auto;
+  
+}
+h3::before{
+    content:" « ";
+    color: grey;
+}
+h3{
+   font-size: 1.5em;
+   text-transform: lowercase;
+
+}
+h3::after{
+    content:" »" ;
+    color: grey;
+}
+a{
+        text-decoration: none;
+        color: black;
+     }
+     a:visited {
+        color:black;
+     }
+ul{
+    padding: 0 ;
+    display: inline;
+}
+nav{
+    text-align: center;
+    background: white;
+    box-shadow: 0px 3px 1px -1px  rgba(0, 0, 0, 0,5);
+    font-size: 1.1em;
+    padding: 15px;
+}
+li{
+    list-style-type: none;
+    display:inline ;
+    margin: 10px;
+}
+li:hover{
+    font-weight: bold;
+}
+footer {
+    background:#1D1D1D ;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin: auto;
+
+}
+#Contact {
+    border: 1px black solid;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom:50px;
+    margin: auto;
+}
+#project{
+    display: flex;
+    flex-wrap: wrap;
+
+}
+#pictures{
+
+
+}
+*{
+    box-sizing:border-box ;
+}
+.separator{
+    width: 40px;
+    height: 1px;
+    margin: 15px auto;
+    display: block;
+    background: #999999;
+}
+.contener {
+    width: 80%;
+    margin: auto;
+
+
+}
+.project{
+    width: 400px;
+    margin: 30px;
+
+}
+.project img{
+    min-width: 400px;
+    height: 266px;
+}
+.pictures {
+    width: 400px;
+    height: 266px;
+    overflow: hidden;
+    margin-bottom: 15px;
+
+}
+.date-project{
+
+}
